@@ -37,3 +37,4 @@ Course: CIS
 ## Project Files
 - student.py: Python source code.
 - README.md: Project documentation.
+- test_student.py: Test case.
