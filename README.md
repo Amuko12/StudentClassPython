@@ -38,3 +38,12 @@ Course: CIS
 - student.py: Python source code.
 - README.md: Project documentation.
 - test_student.py: Test case.
+  
+##API DEVELOPMENT.
+A REST API was developed using Flask in order to manage student records.
+The API supports the following methods:
+-GET/students which retrieves all students.
+-GET/students/ID which retrieves a student using the ID.
+-POST/students which adds a new student.
+-PUT/students/ID which updates student information.
+-DELETE/students/ID which deletes a sudent.
