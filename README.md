@@ -49,4 +49,5 @@ The API supports the following methods:
 -POST/students which adds a new student.
 
 -PUT/students/ID which updates student information.
+
 -DELETE/students/ID which deletes a sudent.
